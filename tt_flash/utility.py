@@ -80,6 +80,8 @@ def get_board_type(board_id: int, from_type: bool = False) -> Optional[str]:
         return "WH_UBB"
     elif upi == 0x36:
         return "P100-1"
+    elif upi == 0x37:
+        return "ORION_SLT-1"
     elif upi == 0x40:
         return "P150A-1"
     elif upi == 0x41:
@@ -119,6 +121,7 @@ def change_to_public_name(codename: str) -> str:
         "P300C": "p300",
         "GALAXY-1": "Galaxy Blackhole",
         "GALAXY-3": "Galaxy Blackhole",
+        "ORION_SLT-1": "Orion SLT",
     }
 
     boardname = name_map.get(codename)
